@@ -1,6 +1,6 @@
 # Soil Health Index and Yield Analytics
 
-Statistical analysis of farm survey and soil-test data from Boro-season rice farms: fertilizer use, grain yield trends, soil nutrient quality, a check on lab accuracy, and a **Composite Soil Status Index (CSSI)** built from four soil parameters.
+Statistical analysis of farm survey and soil-test data from Boro-season rice farms in **West Bengal, India**: fertilizer use, grain yield trends, soil nutrient quality, a check on lab accuracy, and a **Composite Soil Status Index (CSSI)** built from four soil parameters.
 
 **Tools:** Microsoft Excel (Data Analysis ToolPak), descriptive statistics, hypothesis testing, data-quality checks, composite index construction.
 
